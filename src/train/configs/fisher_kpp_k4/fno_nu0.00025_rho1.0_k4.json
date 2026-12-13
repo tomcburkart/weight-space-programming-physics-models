@@ -1,0 +1,17 @@
+{
+ "name": "fno_nu0.00025_rho1.0_k4",
+ "model": "FNO",
+ "network": "FNO;12;18;4;gelu",
+ "nu": 0.00025,
+ "rho": 1,
+ "coarsening": 4,
+ "grid": 64,
+ "dt": 0.02,
+ "optim_config": "adam;100_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/fisher_kpp/{train,val}/nu0.00025_rho1.0.npz subsampled u[:, ::4, ::4]",
+ "source": "phase 1 config src/train/configs/fisher_kpp/fno_nu0.00025_rho1.0.json (same constructor, recipe, seeds); phase 3 coarsening k = 4: grid 256 / 4 = 64, one step = dt = 0.005 x 4",
+ "constructor_adjustment": "none: the FNO string is FNO;modes;hidden;blocks, i.e. 12 Fourier modes (18 = hidden channels); 12 <= 64/2 fits the 64-point grid"
+}

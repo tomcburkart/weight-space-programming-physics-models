@@ -1,0 +1,18 @@
+You are taking part in a benchmark of how well a language model can predict the solution of a partial differential equation by reasoning alone. You must not use any tools, code execution, files, web access or external resources: answer from your own reasoning only. (Tools are disabled in this session.)
+
+Equation (Fisher-KPP, 1D):
+    du/dt = nu * d2u/dx2 + rho * u * (1 - u)
+Parameters: nu = 0.00025, rho = 1.0
+Domain: x in [0, 1), periodic boundary conditions.
+Grid: 128 points, x_i = i / 128 for i = 0, ..., 127 (dx = 0.0078125).
+The reference solution is a highly accurate numerical solution of this equation.
+
+Initial condition u(x_i, t=0), 128 values in order i = 0..127:
+0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0307 0.0992 0.1564 0.1997 0.2268 0.2364 0.2280 0.2020 0.1595 0.1022 0.0327 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0380 0.1183 0.2004 0.2841 0.3691 0.4547 0.5400 0.6237 0.7041 0.7794 0.8472 0.9053 0.9510 0.9820 0.9961 0.9913 0.9662 0.9198 0.8520 0.7632 0.6547 0.5285 0.3874 0.2349 0.0749 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0139 0.1304 0.2388 0.3381 0.4277 0.5075 0.5779 0.6398 0.6943 0.7424 0.7854 0.8242 0.8596 0.8920 0.9215 0.9477 0.9699 0.9869 0.9973 0.9998 0.9925 0.9741 0.9432 0.8989 0.8406 0.7685 0.6831 0.5858 0.4785 0.3637 0.2444 0.1239 0.0059 0.0000 0.0000
+
+Task: predict u at the 128 grid points at the times t = 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0.
+
+Output format (must be followed exactly so it can be parsed): after any reasoning, write a line BEGIN, then one line
+per time, in this order, of the form
+t=0.1: v_0 v_1 ... v_127
+with exactly 128 space-separated numbers with 4 decimals, then a line END. Nothing after END.

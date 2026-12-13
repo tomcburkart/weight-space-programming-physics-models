@@ -1,0 +1,27 @@
+# data, model weights and secrets: never commit
+data/
+.env
+*.env
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.eqx
+*.pkl
+*.pickle
+*.safetensors
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+
+# editor swap files
+*.swp

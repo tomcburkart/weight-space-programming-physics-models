@@ -1,0 +1,14 @@
+{
+ "name": "recipecheck_unet_maze_steps25000",
+ "model": "UNet",
+ "network": "UNet;12;2;relu",
+ "regime": "maze",
+ "grid": 64,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "source": "APEBench defaults: BaseScenario.optim_config and batch_size; network configurations as in the 1D baselines (src/train/configs/fisher_kpp/), here in 2D with 2 channels",
+ "purpose": "recipe check on validation (maze): APEBench default 10k steps vs longer runs"
+}

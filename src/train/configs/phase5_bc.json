@@ -1,0 +1,37 @@
+{
+ "name": "phase5_bc",
+ "brief": "briefs/phase5_BC_budget_data.md",
+ "pairs": [
+  [
+   0.00025,
+   1
+  ],
+  [
+   0.00025,
+   10
+  ],
+  [
+   0.001,
+   1
+  ],
+  [
+   0.001,
+   10
+  ]
+ ],
+ "subset_seed": 20261206,
+ "n_values_C": [
+  1,
+  10,
+  100
+ ],
+ "subset_rule": "nested subsets: np.sort(np.random.default_rng(subset_seed).permutation(1000)[:N]) of the 1,000 training trajectories (seed 0 split)",
+ "steps_B": 100000,
+ "steps_C": 100000,
+ "eval_every": 1000,
+ "save_every": 5000,
+ "selection": "validation 200-step rollout nRMSE from t = 0 on all 100 validation trajectories every 1,000 steps including step 0 and the last step; best checkpoint kept (all approaches, all N). Phase 1 approach 6 (N = 1,000) used the final checkpoint without selection",
+ "approaches_45": "src/train/configs/posttrain_fisher_kpp_v2.json settings (rollout MSE, curriculum m = 1/5/20 at 0/20/50 % of the run, Adam + cosine to 0, batch 32, seed_batch 1, seed_init approach 5 = 0); LR and readout factor from the phase 1 v2 summaries per pair and approach, no new sweep; same batch-index sequence for 4 and 5 (indices into the subset)",
+ "approach_6": "phase 1 configs src/train/configs/fisher_kpp/{fno,unet}_nu*_rho*.json (APEBench FNO;12;18;4;gelu and UNet, adam warmup_cosine peak 1e-3, warmup 2,000, batch 20, seed_init 0, seed_batch 1), trainax one-step supervised step_fn with trainax PermutationMixer batch order, optim step count = steps_C",
+ "devices": "approaches 4/5: MPS, torch.set_num_threads(2); approach 6: CPU JAX through scripts/run_limited.sh (9 threads)"
+}

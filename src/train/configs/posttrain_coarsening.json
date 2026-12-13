@@ -1,0 +1,35 @@
+{
+ "name": "posttrain_coarsening",
+ "brief": "briefs/phase3_posttrain_coarsening.md",
+ "note": "each section loads its phase 1 / 2 recipe config unchanged (base_config) and only adds the coarsening factors and the variant label",
+ "fk": {
+  "base_config": "src/train/configs/posttrain_fisher_kpp_v2.json",
+  "variant": "v2-rollout",
+  "ks": [
+   2,
+   4,
+   8
+  ],
+  "unroll_cap_note": "steps per trajectory 200 / k = 100, 50, 25 >= max m = 20: no cap needed"
+ },
+ "gt": {
+  "base_config": "src/train/configs/posttrain_gray_scott.json",
+  "variant": "gs-rollout",
+  "ks": [
+   2,
+   4,
+   8
+  ],
+  "variant_note": "grid and time step coarsened: grid 64 / k, dt = 2, 5, 10, sub-steps per snapshot 5, 2, 1, box A, B in [-2, 3] (coarsening_wsp.gs_setup)"
+ },
+ "go": {
+  "base_config": "src/train/configs/posttrain_gray_scott.json",
+  "variant": "gs-rollout-grid-only",
+  "ks": [
+   2,
+   4,
+   8
+  ],
+  "variant_note": "grid coarsened only: grid 64 / k, dt = 1, 10 sub-steps per snapshot (grid-only build)"
+ }
+}

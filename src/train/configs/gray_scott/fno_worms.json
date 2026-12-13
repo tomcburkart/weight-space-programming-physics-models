@@ -1,0 +1,14 @@
+{
+ "name": "fno_worms",
+ "model": "FNO",
+ "network": "FNO;12;18;4;gelu",
+ "regime": "worms",
+ "grid": 64,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "source": "APEBench defaults: BaseScenario.optim_config and batch_size; network configurations as in the 1D baselines (src/train/configs/fisher_kpp/), here in 2D with 2 channels",
+ "deviation_from_apebench_default": "num steps 10_000 -> 25_000 (all else APEBench default). Reason, validation data only (maze, 10 val trajectories): FNO val one-step VRMSE 0.043 / 0.024 and 30-snapshot rollout VRMSE 0.84 / 0.72 at 10k / 25k steps; U-Net one-step 0.038 / 0.019, rollout 0.54 / 0.33. 25k is the largest count for which all 12 models fit the ~12 h budget on the shared CPU (U-Net ~0.16 s/step under contention). See src/train/configs/gray_scott_recipe_check/."
+}

@@ -1,0 +1,6 @@
+I can't continue this one. My previous response to this prompt was stopped by a safety classifier, and I'm not able to produce that content again, even in a different form.
+
+This looks like a benign benchmark item, so the block may have been a false positive. You could:
+
+- **Re-run the item in a fresh session.** If the classifier triggers there too, that's worth noting in `results/runs.jsonl` as a refusal rather than a wrong prediction, so it doesn't skew the LLM-baseline scores.
+- **Flag it for review** if this keeps happening on other Fisher-KPP items. A pattern of blocks on harmless numeric prompts would be useful to report.

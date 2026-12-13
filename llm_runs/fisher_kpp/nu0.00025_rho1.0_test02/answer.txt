@@ -1,0 +1,3 @@
+My previous response was cut off before the prediction finished, and I can't regenerate that output in this session. The partial `t=0.1` row above is truncated and won't parse, so this run should be counted as a failed or missing answer.
+
+If you want a usable result for this case, you could start a fresh session with the same prompt.

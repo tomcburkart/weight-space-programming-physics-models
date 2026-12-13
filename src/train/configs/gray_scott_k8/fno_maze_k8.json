@@ -1,0 +1,17 @@
+{
+ "name": "fno_maze_k8",
+ "model": "FNO",
+ "network": "FNO;4;18;4;gelu",
+ "network_phase2": "FNO;12;18;4;gelu",
+ "regime": "maze",
+ "coarsening": 8,
+ "grid": 8,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/gray_scott/{train,val}/maze.npz subsampled u[..., ::16, ::16]",
+ "source": "phase 2 config src/train/configs/gray_scott/fno_maze.json (same constructor, recipe, seeds); phase 3 coarsening k = 8: grid 64 / 8 = 8, one call = one snapshot (10 time units)",
+ "constructor_adjustment": "num_modes 12 -> 4 = min(12, N/2) (FNO;modes;hidden;blocks, 18 = hidden channels): pdequinox takes modes [:m] and [-m:] on the first axis and [:m] of the rfft axis, so m <= N/2 = 4; 12 modes do not fit 8 x 8 (constructor raises an einsum shape error). Same rule for every FNO on this grid"
+}

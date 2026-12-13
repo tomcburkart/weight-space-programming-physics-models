@@ -1,0 +1,58 @@
+{
+ "name": "posttrain_gray_scott",
+ "variant": "gs-rollout",
+ "brief": "briefs/posttrain_gray_scott.md",
+ "regimes": [
+  "maze",
+  "spots",
+  "gliders",
+  "bubbles",
+  "worms",
+  "spirals"
+ ],
+ "regimes_note": "run in the brief's priority order; one model per (approach, regime)",
+ "approaches": [
+  4,
+  5
+ ],
+ "grid": 64,
+ "substeps_per_snapshot": 10,
+ "optimizer": "torch.optim.Adam (betas 0.9, 0.999, eps 1e-8, no weight decay), one parameter group (all parameters at the same lr)",
+ "schedule": "cosine decay from lr to 0 over the run (torch CosineAnnealingLR, T_max = steps, eta_min = 0), no warmup",
+ "loss": "unrolled MSE: from the true snapshot at level j run 10 sub-steps (net calls) per snapshot for m snapshots; loss = mean over the m predicted snapshots of MSE (mean over batch, both channels, 64 x 64); gradients through all 10 m sub-steps",
+ "unroll_curriculum": [
+  [
+   0,
+   1
+  ],
+  [
+   0.3,
+   2
+  ],
+  [
+   0.6,
+   4
+  ]
+ ],
+ "unroll_curriculum_note": "[fraction of run where the phase starts, m]: m = 1 snapshot (10 sub-steps) for the first 30 % of steps, 2 for the next 30 %, 4 (40 sub-steps) for the last 40 %; same fractions in sweep and final runs; identical for approaches 4 and 5",
+ "batch_size": 8,
+ "sampling": "numpy default_rng(seed_batch): trajectory index in 0..49 and level t in 0..99 per batch element, drawn for the run length; window start j = floor(t (101 - m) / 100) so the m-snapshot window fits in the 101-snapshot trajectory; identical sequence for approaches 4 and 5",
+ "lr_grid": [
+  0.001,
+  0.0001,
+  0.00001,
+  0.000001
+ ],
+ "sweep_steps": 500,
+ "eval_every_sweep": 125,
+ "final_steps": 3000,
+ "eval_every_final": 250,
+ "selection": "validation rollout from t = 0 over 30 snapshots (300 sub-steps), all 10 val trajectories, mean VRMSE (src.eval.metrics.vrmse_per_time), every eval_every steps including step 0 and the last step; final run: best checkpoint over all of them (step 0 included, so approach 4 is never worse than approach 3 on this metric); LR sweep: best checkpoint at steps > 0 (step 0 is identical for all LRs), LR with the lowest value chosen per (approach, regime); non-finite = inf",
+ "nonfinite_rule": "a step whose loss or gradients are non-finite is skipped (no parameter update, counted); a run stops if the parameters become non-finite (cannot happen with the skip rule)",
+ "seed_init_approach5": 0,
+ "seed_batch": 1,
+ "dtype": "float32",
+ "device": "mps",
+ "implementation": "training and checkpoint-selection rollouts use the fused Metal kernels of src/train/hinge_mps.py (same parameters, same function as GrayScottNet.forward up to float32 summation order); final validation metrics use the plain GrayScottNet module",
+ "torch_num_threads": 4
+}

@@ -1,0 +1,152 @@
+running 30 cases
+[14:39:39] done gliders_test03: parse_error=None invalid=[] wall=97s out_tokens=12873
+[14:39:44] done gliders_test02: parse_error=None invalid=[] wall=102s out_tokens=13068
+[14:40:12] done gliders_test00: parse_error=None invalid=[] wall=130s out_tokens=17051
+[14:42:35] done bubbles_test01: parse_error=None invalid=[] wall=144s out_tokens=18529
+[14:44:22] done gliders_test04: parse_error=None invalid=[] wall=283s out_tokens=34392
+[14:47:29] done gliders_test01: parse_error=None invalid=[] wall=568s out_tokens=70567
+[14:47:43] done bubbles_test00: parse_error=None invalid=[] wall=479s out_tokens=58971
+[14:49:14] done bubbles_test02: parse_error=None invalid=[] wall=399s out_tokens=49855
+[14:49:18] done bubbles_test04: parse_error=None invalid=[] wall=109s out_tokens=13873
+[14:51:04] done maze_test00: parse_error=None invalid=[] wall=202s out_tokens=27086
+[14:51:59] done maze_test02: parse_error=None invalid=[] wall=161s out_tokens=21139
+[14:53:11] done maze_test03: parse_error=None invalid=[] wall=126s out_tokens=16337
+[14:54:30] done maze_test04: parse_error=None invalid=[] wall=151s out_tokens=18802
+[14:54:35] done worms_test00: parse_error=None invalid=[] wall=85s out_tokens=11612
+[14:55:02] done bubbles_test03: parse_error=None invalid=[] wall=640s out_tokens=74294
+[14:55:03] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:56:39] done maze_test01: parse_error=None invalid=[] wall=445s out_tokens=54379
+[14:56:40] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:57:03] done worms_test02: parse_error=None invalid=[] wall=148s out_tokens=18411
+[14:57:05] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:57:05] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:58:16] done worms_test01: parse_error=None invalid=[] wall=226s out_tokens=29869
+[14:58:17] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:58:42] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:59:06] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[14:59:06] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:00:19] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:00:43] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:01:07] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:01:08] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:02:20] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:02:44] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:03:09] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:03:09] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:04:22] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:04:46] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:05:10] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:05:12] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:06:23] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:06:49] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:07:13] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:07:13] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:08:26] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:08:50] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:09:14] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:09:14] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:10:27] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:10:51] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:11:16] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:11:16] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:12:28] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:12:53] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:13:17] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:13:17] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:14:30] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:14:54] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:15:19] done worms_test03: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:15:19] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:15:20] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:16:32] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:16:55] done worms_test04: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:16:57] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:17:20] done spirals_test00: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:17:21] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:17:21] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:18:33] done spirals_test01: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:18:34] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:18:58] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:19:23] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:19:23] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:20:36] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:21:00] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:21:24] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:21:24] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:22:37] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:23:01] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:23:25] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:23:25] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:24:39] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:25:02] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:25:27] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:25:28] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:26:40] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:27:05] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:27:29] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:27:30] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:28:43] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:29:06] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:29:31] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:29:31] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:30:44] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:31:08] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:31:32] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:31:32] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:32:45] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:33:09] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:33:33] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:33:34] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:34:47] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:35:10] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:35:34] done spirals_test02: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:35:35] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:35:36] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:36:48] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:37:12] done spirals_test03: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:37:13] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:37:36] done spirals_test04: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:37:37] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:37:38] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:38:50] done spots_test00: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:38:51] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:39:14] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:39:38] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:39:39] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:40:52] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:41:16] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:41:40] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:41:40] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:42:53] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:43:17] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:43:41] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:43:41] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:44:55] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:45:18] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:45:43] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:45:44] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:46:56] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:47:20] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:47:45] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:47:45] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:48:59] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:49:22] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:49:46] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:49:47] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:51:00] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:51:23] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:51:47] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:51:48] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:53:01] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:53:24] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:53:49] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:53:49] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:55:03] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:55:25] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:55:50] done spots_test01: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:55:51] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:57:04] call error without output: "You've hit your monthly spend limit · raise it at https://claude.ai/settings/usage?from=cc_cli_limit_message · your 5-hour limit resets 7pm (America/New_York)"; retry in 120 s
+[15:57:27] done spots_test02: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:57:52] done spots_test03: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+[15:59:05] done spots_test04: parse_error=no BEGIN/END block invalid=[] wall=3s out_tokens=0
+not recording: cases without a response: ['worms_test03', 'worms_test04', 'spirals_test00', 'spirals_test01', 'spirals_test02', 'spirals_test03', 'spirals_test04', 'spots_test00', 'spots_test01', 'spots_test02', 'spots_test03', 'spots_test04']

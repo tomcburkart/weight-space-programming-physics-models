@@ -1,0 +1,17 @@
+{
+ "name": "unet_nu0.00025_rho1.0_k2",
+ "model": "U-Net",
+ "network": "UNet;12;2;relu",
+ "nu": 0.00025,
+ "rho": 1,
+ "coarsening": 2,
+ "grid": 128,
+ "dt": 0.01,
+ "optim_config": "adam;100_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/fisher_kpp/{train,val}/nu0.00025_rho1.0.npz subsampled u[:, ::2, ::2]",
+ "source": "phase 1 config src/train/configs/fisher_kpp/unet_nu0.00025_rho1.0.json (same constructor, recipe, seeds); phase 3 coarsening k = 2: grid 256 / 2 = 128, one step = dt = 0.005 x 2",
+ "constructor_adjustment": "none: 2 levels need N divisible by 4; 128 points -> bottleneck 32"
+}

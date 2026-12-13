@@ -1,0 +1,17 @@
+{
+ "name": "fno_spots_k4",
+ "model": "FNO",
+ "network": "FNO;8;18;4;gelu",
+ "network_phase2": "FNO;12;18;4;gelu",
+ "regime": "spots",
+ "coarsening": 4,
+ "grid": 16,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/gray_scott/{train,val}/spots.npz subsampled u[..., ::8, ::8]",
+ "source": "phase 2 config src/train/configs/gray_scott/fno_spots.json (same constructor, recipe, seeds); phase 3 coarsening k = 4: grid 64 / 4 = 16, one call = one snapshot (10 time units)",
+ "constructor_adjustment": "num_modes 12 -> 8 = min(12, N/2) (FNO;modes;hidden;blocks, 18 = hidden channels): pdequinox takes modes [:m] and [-m:] on the first axis and [:m] of the rfft axis, so m <= N/2 = 8; 12 modes do not fit 16 x 16 (constructor raises an einsum shape error). Same rule for every FNO on this grid"
+}

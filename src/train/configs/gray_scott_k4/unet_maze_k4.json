@@ -1,0 +1,17 @@
+{
+ "name": "unet_maze_k4",
+ "model": "UNet",
+ "network": "UNet;12;2;relu",
+ "network_phase2": "UNet;12;2;relu",
+ "regime": "maze",
+ "coarsening": 4,
+ "grid": 16,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/gray_scott/{train,val}/maze.npz subsampled u[..., ::8, ::8]",
+ "source": "phase 2 config src/train/configs/gray_scott/unet_maze.json (same constructor, recipe, seeds); phase 3 coarsening k = 4: grid 64 / 4 = 16, one call = one snapshot (10 time units)",
+ "constructor_adjustment": "none: 2 levels run on 16 x 16 (bottleneck 4 x 4)"
+}

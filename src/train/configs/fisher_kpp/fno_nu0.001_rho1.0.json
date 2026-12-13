@@ -1,0 +1,14 @@
+{
+ "name": "fno_nu0.001_rho1.0",
+ "model": "FNO",
+ "network": "FNO;12;18;4;gelu",
+ "nu": 0.001,
+ "rho": 1,
+ "grid": 256,
+ "optim_config": "adam;100_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "source": "APEBench defaults: BaseScenario.optim_config and batch_size; 1D network sizes from APEBench (~30k params per architecture)",
+ "deviation_from_apebench_default": "num steps 10_000 -> 100_000 (all else default). Reason, validation data only: default = 1 epoch of our 200k one-step windows (APEBench default data = 2.5k windows, ~80 epochs); val rollout nRMSE at (nu, rho) = (1e-3, 1): FNO 0.084 / 0.016 / 0.0083 at 10k / 50k / 100k steps, U-Net 0.079 / 0.0126 at 10k / 50k. See src/train/configs/fisher_kpp_recipe_check/."
+}

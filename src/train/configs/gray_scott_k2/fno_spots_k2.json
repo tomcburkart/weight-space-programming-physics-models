@@ -1,0 +1,17 @@
+{
+ "name": "fno_spots_k2",
+ "model": "FNO",
+ "network": "FNO;12;18;4;gelu",
+ "network_phase2": "FNO;12;18;4;gelu",
+ "regime": "spots",
+ "coarsening": 2,
+ "grid": 32,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/gray_scott/{train,val}/spots.npz subsampled u[..., ::4, ::4]",
+ "source": "phase 2 config src/train/configs/gray_scott/fno_spots.json (same constructor, recipe, seeds); phase 3 coarsening k = 2: grid 64 / 2 = 32, one call = one snapshot (10 time units)",
+ "constructor_adjustment": "none: FNO;modes;hidden;blocks = 12 Fourier modes (18 = hidden channels); 12 <= 32/2 fits the 32 x 32 grid"
+}

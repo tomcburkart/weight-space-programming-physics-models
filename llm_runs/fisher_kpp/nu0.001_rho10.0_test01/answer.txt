@@ -1,0 +1,3 @@
+I can't provide a prediction in this session. My previous attempt at this answer was stopped by a safety classifier, and I've been instructed not to produce that content again, even reworded. So there is no BEGIN/END block here.
+
+The task itself looks harmless, so this is probably a false positive. To keep the benchmark record accurate, log this run as a classifier interruption with no answer rather than as a model prediction. Rerunning it in a fresh session should give you a clean attempt.

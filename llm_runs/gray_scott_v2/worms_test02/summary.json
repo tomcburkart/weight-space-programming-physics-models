@@ -1,0 +1,151 @@
+{
+  "id": "worms_test02",
+  "regime": "worms",
+  "f": 0.058,
+  "k": 0.065,
+  "ic_type": "gaussians",
+  "seed": 4002,
+  "index": 2,
+  "protocol": "v2",
+  "wall_s": 147.81310304207727,
+  "exit": 0,
+  "invalid": [],
+  "parse_error": null,
+  "n_attempts": 1,
+  "repair_turns": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "turns": [
+        {
+          "turn": "initial",
+          "exit": 0,
+          "wall_s": 147.81310304207727,
+          "usage": {
+            "input_tokens": 2,
+            "cache_creation_input_tokens": 2558,
+            "cache_read_input_tokens": 2419,
+            "output_tokens": 18411,
+            "output_tokens_details": {
+              "thinking_tokens": 9875
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 2558,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "inference_geo": "global",
+            "iterations": [
+              {
+                "input_tokens": 2,
+                "output_tokens": 18411,
+                "cache_read_input_tokens": 2419,
+                "cache_creation_input_tokens": 2558,
+                "cache_creation": {
+                  "ephemeral_5m_input_tokens": 0,
+                  "ephemeral_1h_input_tokens": 2558
+                },
+                "type": "message"
+              }
+            ],
+            "speed": "standard",
+            "fallback_credit": null
+          },
+          "reasoning_chars": 7810,
+          "stderr_tail": ""
+        }
+      ],
+      "parse_error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 18411,
+    "cache_creation_input_tokens": 2558,
+    "cache_read_input_tokens": 2419,
+    "thinking_tokens": 9875
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.326",
+  "api_key_source": "none",
+  "vrmse_per_snapshot": [
+    0.5955446218357184,
+    0.6070157270577418,
+    0.5563955287965634,
+    0.5073988058862337,
+    0.47569333446022427,
+    0.4641304150089458,
+    0.47200251128959236,
+    0.5019094227805501,
+    0.5532844035373914,
+    0.6183473295211546
+  ],
+  "nrmse_per_snapshot": [
+    0.13881150521144994,
+    0.1586942297253186,
+    0.1445527438625157,
+    0.12788374274829578,
+    0.11619103938400825,
+    0.10998732034250983,
+    0.108071097169602,
+    0.10960855561985011,
+    0.11394287889080097,
+    0.12017275719831176
+  ],
+  "vrmse": 0.5351722100174116,
+  "nrmse": 0.1247915870152663,
+  "vrmse_A": 0.6698172718373219,
+  "vrmse_B": 0.40052714819750124,
+  "persistence_vrmse_per_snapshot": [
+    0.719221509846427,
+    0.8508426033945067,
+    0.8897986403963419,
+    0.9138718175905896,
+    0.9360263683807915,
+    0.9587519240491577,
+    0.984075364344527,
+    1.0148624774195658,
+    1.0537307580144537,
+    1.0982342346323812
+  ],
+  "persistence_nrmse_per_snapshot": [
+    0.17702006793086214,
+    0.23756716320140187,
+    0.24855353128566282,
+    0.24557001866652658,
+    0.23902028655090607,
+    0.2318948402048626,
+    0.22528135493065576,
+    0.2196726968031705,
+    0.21540537747076838,
+    0.21270974438181353
+  ],
+  "persistence_vrmse": 0.9419415698068742,
+  "persistence_nrmse": 0.225269508142663,
+  "n_near_uniform_snapshots": 0,
+  "vrmse_excl_near_uniform": 0.5351722100174116,
+  "pred_range_A": [
+    0.414,
+    1.0
+  ],
+  "pred_range_B": [
+    0.0,
+    0.436
+  ],
+  "ref_range_A": [
+    0.09919366985559464,
+    1.0000079870224
+  ],
+  "ref_range_B": [
+    -0.00019257760141044855,
+    0.6905091404914856
+  ],
+  "out_of_range": false,
+  "frac_out_of_unit_range_pred": 0.0,
+  "frac_out_of_unit_range_ref": 0.0,
+  "ic_out_of_unit_range": false
+}

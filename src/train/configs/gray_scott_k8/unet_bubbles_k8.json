@@ -1,0 +1,17 @@
+{
+ "name": "unet_bubbles_k8",
+ "model": "UNet",
+ "network": "UNet;12;2;relu",
+ "network_phase2": "UNet;12;2;relu",
+ "regime": "bubbles",
+ "coarsening": 8,
+ "grid": 8,
+ "dt": 10,
+ "optim_config": "adam;25_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "data": "data/gray_scott/{train,val}/bubbles.npz subsampled u[..., ::16, ::16]",
+ "source": "phase 2 config src/train/configs/gray_scott/unet_bubbles.json (same constructor, recipe, seeds); phase 3 coarsening k = 8: grid 64 / 8 = 8, one call = one snapshot (10 time units)",
+ "constructor_adjustment": "none: 2 levels run on 8 x 8 (bottleneck 2 x 2; at 2 x 2 the periodic 3 x 3 kernels wrap onto the same neighbours, degenerate but valid, so the nearest valid setting is the original one)"
+}

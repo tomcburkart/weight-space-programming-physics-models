@@ -1,0 +1,14 @@
+{
+ "name": "recipecheck_fno_nu0.00025_rho1.0_steps10000",
+ "model": "FNO",
+ "network": "FNO;12;18;4;gelu",
+ "nu": 0.00025,
+ "rho": 1,
+ "grid": 256,
+ "optim_config": "adam;10_000;warmup_cosine;0.0;1e-3;2_000",
+ "batch_size": 20,
+ "seed_init": 0,
+ "seed_batch": 1,
+ "source": "APEBench defaults: BaseScenario.optim_config and batch_size; 1D network sizes from APEBench (~30k params per architecture)",
+ "purpose": "APEBench default recipe unchanged (10k steps); superseded, validation only"
+}

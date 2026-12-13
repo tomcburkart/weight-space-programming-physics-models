@@ -1,0 +1,12 @@
+{
+ "name": "phase5_pp",
+ "brief": "briefs/phase5_D3_train.md",
+ "subset_seed": 20261206,
+ "steps": 100000,
+ "eval_every": 1000,
+ "save_every": 5000,
+ "subset_rule": "S0: C's nested subsets of the 1,000 Fisher-KPP training trajectories (np.sort(default_rng(seed).permutation(1000)[:N])); S1/S2 (100 training trajectories): np.sort(default_rng(seed).permutation(100)[:N]), N = 100 is all",
+ "selection": "validation 200-step rollout nRMSE from t = 0 on all 100 validation trajectories every 1,000 steps including step 0 and the last step; best checkpoint kept (as C, src/train/configs/phase5_bc.json)",
+ "recipe": "setups 2-4: C's approach 4/5 recipe (posttrain_fisher_kpp_v2.json: rollout MSE, curriculum m = 1/5/20 at 0/20/50 %, Adam + cosine to 0, batch 32, seed_batch 1), float32 MPS, torch threads 2; LR 1e-3 for all (no sweep, C approach 5 LR at (1e-3, 1)); readout factor 1 for setups 2/3 (readout only trains), 0.1 for setup 4 (as C approach 5 at (1e-3, 1)); setup 4 init seed 0. Setup 5: C's run_6 (phase 1 FNO/U-Net configs for (1e-3, 1)), CPU JAX via scripts/run_limited.sh",
+ "eval_every_note": "brief text says every 500 steps, but C (whose S0 setup 4/5 runs are reused) used 1,000; 1,000 kept for comparability"
+}

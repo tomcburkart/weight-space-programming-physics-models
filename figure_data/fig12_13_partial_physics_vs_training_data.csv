@@ -1,0 +1,76 @@
+system,model,params_total,n_train,test_nrmse
+Fisher-KPP,"Euler, exact reaction",,,0.000511
+Fisher-KPP,WSPN-PT (unknown),750,1,0.000488
+Fisher-KPP,WSPN-PT (unknown),750,10,0.0004
+Fisher-KPP,WSPN-PT (unknown),750,100,0.00039
+Fisher-KPP,WSPN-PT (reaction),377,1,0.000495
+Fisher-KPP,WSPN-PT (reaction),377,10,0.000412
+Fisher-KPP,WSPN-PT (reaction),377,100,0.000406
+Fisher-KPP,CNN-RI,377,1,0.0508
+Fisher-KPP,CNN-RI,377,10,0.0116
+Fisher-KPP,CNN-RI,377,100,0.0175
+Fisher-KPP,DNN-FNO,32527,1,0.75
+Fisher-KPP,DNN-FNO,32527,10,0.379
+Fisher-KPP,DNN-FNO,32527,100,0.0141
+Fisher-KPP,DNN-U-Net,27193,1,0.529
+Fisher-KPP,DNN-U-Net,27193,10,0.053
+Fisher-KPP,DNN-U-Net,27193,100,0.011
+spruce budworm,"Euler, exact reaction",,,0.000428
+spruce budworm,WSPN-PT (unknown),3396,1,0.000437
+spruce budworm,WSPN-PT (unknown),3396,10,0.000396
+spruce budworm,WSPN-PT (unknown),3396,100,0.000399
+spruce budworm,WSPN-PT (reaction),1700,1,0.000453
+spruce budworm,WSPN-PT (reaction),1700,10,0.000415
+spruce budworm,WSPN-PT (reaction),1700,100,0.000421
+spruce budworm,CNN-RI,1700,1,0.0429
+spruce budworm,CNN-RI,1700,10,0.0136
+spruce budworm,CNN-RI,1700,100,0.00983
+spruce budworm,DNN-FNO,32527,1,0.763
+spruce budworm,DNN-FNO,32527,10,0.464
+spruce budworm,DNN-FNO,32527,100,0.0148
+spruce budworm,DNN-U-Net,27193,1,0.419
+spruce budworm,DNN-U-Net,27193,10,0.0584
+spruce budworm,DNN-U-Net,27193,100,0.0136
+sine variant,"Euler, exact reaction",,,0.000802
+sine variant,WSPN-PT (unknown),1254,1,0.000564
+sine variant,WSPN-PT (unknown),1254,10,0.000507
+sine variant,WSPN-PT (unknown),1254,100,0.000501
+sine variant,WSPN-PT (reaction),629,1,0.0006
+sine variant,WSPN-PT (reaction),629,10,0.000532
+sine variant,WSPN-PT (reaction),629,100,0.000528
+sine variant,CNN-RI,629,1,0.0426
+sine variant,CNN-RI,629,10,0.0246
+sine variant,CNN-RI,629,100,0.0207
+sine variant,DNN-FNO,32527,1,0.744
+sine variant,DNN-FNO,32527,10,0.385
+sine variant,DNN-FNO,32527,100,0.0132
+sine variant,DNN-U-Net,27193,1,0.204
+sine variant,DNN-U-Net,27193,10,0.0574
+sine variant,DNN-U-Net,27193,100,0.00693
+Fisher-KPP,UDE (unknown),1158,1,0.000523
+Fisher-KPP,UDE (unknown),1158,10,0.000473
+Fisher-KPP,UDE (unknown),1158,100,0.000429
+Fisher-KPP,UDE (reaction),1157,1,0.0005
+Fisher-KPP,UDE (reaction),1157,10,0.000441
+Fisher-KPP,UDE (reaction),1157,100,0.000423
+Fisher-KPP,UDE-CNN,1478,1,0.00131
+Fisher-KPP,UDE-CNN,1478,10,0.000361
+Fisher-KPP,UDE-CNN,1478,100,0.000251
+spruce budworm,UDE (unknown),1158,1,0.000386
+spruce budworm,UDE (unknown),1158,10,0.000373
+spruce budworm,UDE (unknown),1158,100,0.000356
+spruce budworm,UDE (reaction),1157,1,0.00039
+spruce budworm,UDE (reaction),1157,10,0.00038
+spruce budworm,UDE (reaction),1157,100,0.000373
+spruce budworm,UDE-CNN,1478,1,0.000699
+spruce budworm,UDE-CNN,1478,10,0.000291
+spruce budworm,UDE-CNN,1478,100,0.000257
+sine variant,UDE (unknown),1159,1,0.000597
+sine variant,UDE (unknown),1159,10,0.000535
+sine variant,UDE (unknown),1159,100,0.000553
+sine variant,UDE (reaction),1157,1,0.000585
+sine variant,UDE (reaction),1157,10,0.000521
+sine variant,UDE (reaction),1157,100,0.000505
+sine variant,UDE-CNN,1479,1,0.000458
+sine variant,UDE-CNN,1479,10,0.000307
+sine variant,UDE-CNN,1479,100,0.000269

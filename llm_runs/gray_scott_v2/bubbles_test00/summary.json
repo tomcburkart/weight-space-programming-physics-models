@@ -1,0 +1,151 @@
+{
+  "id": "bubbles_test00",
+  "regime": "bubbles",
+  "f": 0.098,
+  "k": 0.057,
+  "ic_type": "gaussians",
+  "seed": 2002,
+  "index": 0,
+  "protocol": "v2",
+  "wall_s": 478.7567083328031,
+  "exit": 0,
+  "invalid": [],
+  "parse_error": null,
+  "n_attempts": 1,
+  "repair_turns": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "turns": [
+        {
+          "turn": "initial",
+          "exit": 0,
+          "wall_s": 478.7567083328031,
+          "usage": {
+            "input_tokens": 2,
+            "cache_creation_input_tokens": 2558,
+            "cache_read_input_tokens": 2419,
+            "output_tokens": 58971,
+            "output_tokens_details": {
+              "thinking_tokens": 50706
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 2558,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "inference_geo": "global",
+            "iterations": [
+              {
+                "input_tokens": 2,
+                "output_tokens": 58971,
+                "cache_read_input_tokens": 2419,
+                "cache_creation_input_tokens": 2558,
+                "cache_creation": {
+                  "ephemeral_5m_input_tokens": 0,
+                  "ephemeral_1h_input_tokens": 2558
+                },
+                "type": "message"
+              }
+            ],
+            "speed": "standard",
+            "fallback_credit": null
+          },
+          "reasoning_chars": 37123,
+          "stderr_tail": ""
+        }
+      ],
+      "parse_error": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 58971,
+    "cache_creation_input_tokens": 2558,
+    "cache_read_input_tokens": 2419,
+    "thinking_tokens": 50706
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.326",
+  "api_key_source": "none",
+  "vrmse_per_snapshot": [
+    0.09743883096703054,
+    0.2996720464404339,
+    0.4613624350875169,
+    0.5306235614128498,
+    0.5510629429175629,
+    0.5497229393925033,
+    0.5394687880767348,
+    0.5280185283238807,
+    0.518150808865185,
+    0.5106933573797084
+  ],
+  "nrmse_per_snapshot": [
+    0.03985448710262634,
+    0.10710236604654651,
+    0.15048407424522192,
+    0.16317096835285455,
+    0.16372494243447042,
+    0.16069543495952165,
+    0.15692631134531315,
+    0.15359603041566652,
+    0.150827400357029,
+    0.1484842686312316
+  ],
+  "vrmse": 0.45862142388634075,
+  "nrmse": 0.13948662838904816,
+  "vrmse_A": 0.4857000802282455,
+  "vrmse_B": 0.43154276754443577,
+  "persistence_vrmse_per_snapshot": [
+    0.8563922251405593,
+    0.8808166657055059,
+    0.9337586834057252,
+    0.9698841081276428,
+    0.9880644193128393,
+    0.9939769289282743,
+    0.9928733707004016,
+    0.9888236049035259,
+    0.9846793892053475,
+    0.981881629933429
+  ],
+  "persistence_nrmse_per_snapshot": [
+    0.3741101520712909,
+    0.37935912161866936,
+    0.37263279096351926,
+    0.3630267580401491,
+    0.35576012183843847,
+    0.3515365898365426,
+    0.3495026445048956,
+    0.3485270072774955,
+    0.3477785802201108,
+    0.34681004384441644
+  ],
+  "persistence_vrmse": 0.9571151025363251,
+  "persistence_nrmse": 0.35890438102155287,
+  "n_near_uniform_snapshots": 0,
+  "vrmse_excl_near_uniform": 0.45862142388634075,
+  "pred_range_A": [
+    0.135,
+    1.0
+  ],
+  "pred_range_B": [
+    0.0,
+    0.728
+  ],
+  "ref_range_A": [
+    0.13067938387393951,
+    0.999994695186615
+  ],
+  "ref_range_B": [
+    -0.0003700009547173977,
+    0.757561206817627
+  ],
+  "out_of_range": false,
+  "frac_out_of_unit_range_pred": 0.0,
+  "frac_out_of_unit_range_ref": 0.0,
+  "ic_out_of_unit_range": false
+}

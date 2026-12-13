@@ -1,0 +1,30 @@
+You are taking part in a benchmark of how well a language model can predict the solution of a partial differential equation by reasoning alone. You must not use any tools, code execution, files, web access or external resources: answer from your own reasoning only. (Tools are disabled in this session.)
+
+Equation (Fisher-KPP, 1D):
+    du/dt = nu * d2u/dx2 + rho * u * (1 - u)
+Parameters: nu = 0.00025, rho = 1.0
+Domain: x in [0, 1), periodic boundary conditions.
+Grid: 128 points, x_i = i / 128 for i = 0, ..., 127 (dx = 0.0078125).
+The reference solution is a highly accurate numerical solution of this equation.
+
+Initial condition u(x_i, t=0), 128 values in order i = 0..127, 16 per line (i = index of the first value):
+i=0: 0.4501 0.3538 0.2630 0.1807 0.1096 0.0518 0.0085 0.0000 0.0000 0.0000 0.0000 0.0077 0.0403 0.0776 0.1163 0.1527
+i=16: 0.1835 0.2054 0.2154 0.2113 0.1912 0.1542 0.1002 0.0297 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+i=32: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.1071 0.2716 0.4267
+i=48: 0.5675 0.6896 0.7895 0.8643 0.9121 0.9320 0.9241 0.8894 0.8300 0.7488 0.6494 0.5361 0.4134 0.2862 0.1595 0.0380
+i=64: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0424 0.1434 0.2433 0.3379
+i=80: 0.4234 0.4963 0.5536 0.5930 0.6128 0.6121 0.5908 0.5494 0.4893 0.4124 0.3215 0.2197 0.1105 0.0000 0.0000 0.0000
+i=96: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0241 0.1583 0.2938
+i=112: 0.4267 0.5529 0.6688 0.7710 0.8567 0.9236 0.9701 0.9953 0.9988 0.9814 0.9443 0.8894 0.8191 0.7366 0.6452 0.5485
+
+Task: predict u at the 128 grid points at the times t = 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0.
+
+Output format (must be followed exactly so it can be parsed): after any reasoning, write a line BEGIN, then for each
+time in the order above, 8 lines of 16 values each:
+t=0.1 i=0: v_0 v_1 ... v_15
+t=0.1 i=16: v_16 ... v_31
+...
+t=0.1 i=112: v_112 ... v_127
+t=0.2 i=0: ...
+Each line has exactly 16 space-separated numbers with 4 decimals; i is the grid index of the line's first value.
+That is 8 lines per time and 80 lines in total. Then a line END. Nothing after END.

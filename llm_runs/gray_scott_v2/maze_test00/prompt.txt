@@ -1,0 +1,42 @@
+You are taking part in a benchmark of how well a language model can predict the solution of a partial differential equation by reasoning alone. You must not use any tools, code execution, files, web access or external resources: answer from your own reasoning only. (Tools are disabled in this session.)
+
+Equations (Gray-Scott reaction-diffusion, 2D, two species A and B):
+    dA/dt = delta_A * (d2A/dx2 + d2A/dy2) - A * B^2 + f * (1 - A)
+    dB/dt = delta_B * (d2B/dx2 + d2B/dy2) + A * B^2 - (f + k) * B
+Parameters: delta_A = 2e-5, delta_B = 1e-5, f = 0.029, k = 0.057
+Domain: (x, y) in [-1, 1)^2, periodic boundary conditions in x and in y (period 2).
+Sample points: 8 x 8, x_i = -1 + 0.25 i and y_j = -1 + 0.25 j for i, j = 0, ..., 7 (spacing 0.25).
+The values below, and the values to predict, are point samples of a highly accurate numerical solution of these equations computed on a much finer grid. The field between the sample points is not given.
+
+Initial condition at t = 0: one line per species and grid row j (y = y_j), with the 8 values for i = 0..7 (x = x_0 .. x_7):
+t=0 A j=0: 0.9933 0.7227 0.9599 0.9824 0.9546 0.7458 0.7656 0.9837
+t=0 A j=1: 0.8368 0.9993 0.9990 0.9992 0.7443 0.9963 0.2729 0.9504
+t=0 A j=2: 1.0000 1.0000 1.0000 1.0000 0.9999 0.9722 0.7663 0.9074
+t=0 A j=3: 0.9883 0.8444 1.0000 1.0000 0.9978 0.6373 0.9001 0.9152
+t=0 A j=4: 0.7278 0.9984 0.6716 1.0000 1.0000 1.0000 0.9993 0.9953
+t=0 A j=5: 0.9807 0.9294 0.8451 0.8737 0.9998 0.7315 0.9993 0.9041
+t=0 A j=6: 1.0000 0.9581 0.9913 1.0000 0.9663 0.9956 1.0000 1.0000
+t=0 A j=7: 1.0000 0.9866 0.4687 0.9993 0.9999 0.9985 0.9925 1.0000
+t=0 B j=0: 0.0000 0.3674 0.0127 0.0406 0.0000 0.0000 0.0000 0.0000
+t=0 B j=1: 0.0000 0.0003 0.0001 0.0000 0.0014 0.0138 0.0000 0.0003
+t=0 B j=2: 0.0000 0.0000 0.0927 0.0168 0.0030 0.0020 0.0012 0.0699
+t=0 B j=3: 0.0000 0.0000 0.0000 0.1159 0.0016 0.1617 0.0280 0.0001
+t=0 B j=4: 0.0057 0.0000 0.0000 0.0451 0.0000 0.0000 0.0000 0.1221
+t=0 B j=5: 0.0096 0.0000 0.0000 0.0000 0.0003 0.0025 0.0000 0.0033
+t=0 B j=6: 0.2249 0.0000 0.0000 0.0000 0.0000 0.0000 0.0007 0.3223
+t=0 B j=7: 0.0000 0.1365 0.0029 0.0000 0.0000 0.0000 0.0520 0.0003
+
+Task: predict A and B at the 8 x 8 sample points at the times t = 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.
+
+Output format (must be followed exactly so it can be parsed): after any reasoning, write a line BEGIN, then for each
+time in the order above, 8 lines for A (rows j = 0..7) followed by 8 lines for B (rows j = 0..7):
+t=10 A j=0: A(x_0,y_0) A(x_1,y_0) ... A(x_7,y_0)
+t=10 A j=1: A(x_0,y_1) ... A(x_7,y_1)
+...
+t=10 A j=7: ...
+t=10 B j=0: B(x_0,y_0) ... B(x_7,y_0)
+...
+t=10 B j=7: ...
+t=20 A j=0: ...
+Each line has exactly 8 space-separated numbers with 4 decimals, ordered by i = 0..7; j is the row index.
+That is 16 lines per time and 160 lines in total. Then a line END. Nothing after END.

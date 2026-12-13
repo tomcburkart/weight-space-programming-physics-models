@@ -1,0 +1,48 @@
+{
+  "id": "nu0.00025_rho1.0_test00",
+  "nu": 0.00025,
+  "rho": 1.0,
+  "wall_s": 722.0798873340245,
+  "exit": 0,
+  "invalid": [],
+  "parse_error": "bad rows: {0.1: 128, 0.2: 128, 0.3: 128, 0.4: 128, 0.5: 128, 0.6: 127, 0.7: 128, 0.8: 128, 0.9: 127, 1.0: 127}",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1976,
+    "cache_read_input_tokens": 2419,
+    "output_tokens": 84125,
+    "output_tokens_details": {
+      "thinking_tokens": 77287
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1976,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 84125,
+        "cache_read_input_tokens": 2419,
+        "cache_creation_input_tokens": 1976,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1976
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "num_turns": 1,
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.326",
+  "api_key_source": "none",
+  "stderr_tail": ""
+}
